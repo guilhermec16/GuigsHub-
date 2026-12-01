@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuigsHub - Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="logo">Guigs<span>Hub</span></h1>
+
+        <input type="text" placeholder="Pesquisar tarefas..." class="pesquisa">
+
+        <div class="perfil">
+            <span class="notificacao">♧</span>
+            <div class="avatar">G</div>
+        </div>
+    </header>
+
+    <div class="menu-lateral">
+        <nav>
+            <a href="#" class="ativo">⌂ <span>Início</span></a>
+            <a href="#">☑ <span>Tarefas</span></a>
+            <a href="#">▦ <span>Calendário</span></a>
+            <a href="#">▥ <span>Estatísticas</span></a>
+            <a href="#">◆ <span>Categorias</span></a>
+            <a href="#">⌕ <span>Pesquisar</span></a>
+        </nav>
+
+        <div class="tema">
+            ☀️ <span></span> ☾
+        </div>
+    </div>
+
+    <main>
+
+        <section class="boas-vindas">
+            <h2>Olá, <span>Guigs!</span></h2>
+            <p>Organize suas tarefas e conquiste seus objetivos.</p>
+        </section>
+
+        <section class="resumo">
+
+            <div class="card">
+                <div class="icone">☑</div>
+                <div>
+                    <h3>6</h3>
+                    <p>Total</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icone">◷</div>
+                <div>
+                    <h3>3</h3>
+                    <p>Pendentes</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="icone">●</div>
+                <div>
+                    <h3>3</h3>
+                    <p>Concluídas</p>
+                </div>
+            </div>
+
+            <div class="card progresso">
+                <h3>Seu progresso</h3>
+                <div class="barra">
+                    <div></div>
+                </div>
+                <strong>50%</strong>
+            </div>
+
+        </section>
+
+        <section class="conteudo">
+
+            <div class="tarefas painel">
+
+                <div class="titulo-painel">
+                    <h3><span>●</span> Minhas Tarefas</h3>
+                    <button>+ Nova Tarefa</button>
+                </div>
+
+                <div class="lista">
+
+                    <div class="tarefa">
+                        <div class="check"></div>
+                        <p>Estudar JavaScript</p>
+                        <span class="prioridade alta">Alta</span>
+                        <span class="data">▦ 10/12/2026</span>
+                        <span class="categoria">Estudos</span>
+                        <span class="acoes">✎ <b>▤</b></span>
+                    </div>
+
+                    <div class="tarefa">
+                        <div class="check"></div>
+                        <p>Fazer atividade do SENAI</p>
+                        <span class="prioridade media">Média</span>
+                        <span class="data">▦ 09/12/2026</span>
+                        <span class="categoria">Trabalho</span>
+                        <span class="acoes">✎ <b>▤</b></span>
+                    </div>
+
+                    <div class="tarefa">
+                        <div class="check"></div>
+                        <p>Organizar o quarto</p>
+                        <span class="prioridade baixa">Baixa</span>
+                        <span class="data">▦ 11/12/2026</span>
+                        <span class="categoria">Pessoal</span>
+                        <span class="acoes">✎ <b>▤</b></span>
+                    </div>
+
+                    <div class="tarefa">
+                        <div class="check"></div>
+                        <p>Ler um livro</p>
+                        <span class="prioridade media">Média</span>
+                        <span class="data">▦ 08/12/2026</span>
+                        <span class="categoria">Pessoal</span>
+                        <span class="acoes">✎ <b>▤</b></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="calendario painel">
+
+                <h3><span>▦</span> Calendário</h3>
+
+                <h4>Dezembro 2026</h4>
+
+                <div class="dias">
+                    <span>Dom</span>
+                    <span>Seg</span>
+                    <span>Ter</span>
+                    <span>Qua</span>
+                    <span>Qui</span>
+                    <span>Sex</span>
+                    <span>Sáb</span>
+                </div>
+
+                <div class="datas">
+                    <span class="fora">29</span>
+                    <span class="fora">30</span>
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <span>6</span>
+                    <span>7</span>
+                    <span>8</span>
+                    <span>9</span>
+                    <span class="selecionado">10</span>
+                    <span>11</span>
+                    <span>12</span>
+                    <span>13</span>
+                    <span>14</span>
+                    <span>15</span>
+                    <span>16</span>
+                    <span>17</span>
+                    <span>18</span>
+                    <span>19</span>
+                    <span>20</span>
+                    <span>21</span>
+                    <span>22</span>
+                    <span>23</span>
+                    <span>24</span>
+                    <span>25</span>
+                    <span>26</span>
+                    <span>27</span>
+                    <span>28</span>
+                    <span>29</span>
+                    <span>30</span>
+                    <span>31</span>
+                    <span class="fora">1</span>
+                    <span class="fora">2</span>
+                </div>
+
+            </div>
+
+            <div class="categorias painel">
+
+                <h3><span>◆</span> Categorias</h3>
+
+                <div class="botoes-categorias">
+                    <button class="selecionada">Estudos</button>
+                    <button>Trabalho</button>
+                    <button>Pessoal</button>
+                    <button>Outros</button>
+                </div>
+
+            </div>
+
+            <div class="resumo-rapido painel">
+
+                <h3><span>▥</span> Resumo Rápido</h3>
+
+                <p>50% das suas tarefas foram concluídas!</p>
+
+                <div class="barra">
+                    <div></div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
