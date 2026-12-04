@@ -32,7 +32,7 @@ O **GuigsHub** é uma aplicação web front-end desenvolvida para resolver esse 
 - **RNF01 – Responsividade:** Interface adaptável para dispositivos móveis (smartphones), tablets e desktops.
 - **RNF02 – Usabilidade:** Design limpo, intuitivo e com feedback visual claro para ações e erros.
 - **RNF03 – Validação de dados:** Impedimento de envio de campos vazios ou formatos inválidos antes do processamento.
-- **RNF04 – Desempenho:** Execução 100% client-side com carregamento instantâneo e hospedagem via Vercel.
+- **RNF04 – Desempenho:** Execução 100% client-side com carregamento instantâneo e hospedagem via github pages.
 
 ---
 
